@@ -1,0 +1,6 @@
+{
+  "name": "Novel Builder",
+  "description": "An AI-powered novel drafting tool that takes your world-building and outlines to generate cohesive chapters iteratively.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
